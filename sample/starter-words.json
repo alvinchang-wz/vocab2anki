@@ -1,0 +1,90 @@
+[
+  {
+    "traditional": "道地",
+    "simplified": "道地",
+    "pinyin": "dàodì",
+    "english": "authentic; natural-sounding (Taiwan usage; the mainland usually says 地道 dìdao)",
+    "phrase": "道地的說法 (dàodì de shuōfǎ) — an authentic way of saying it",
+    "sentence": "你這句中文說得很道地！",
+    "sentence_pinyin": "Nǐ zhè jù Zhōngwén shuō de hěn dàodì!",
+    "sentence_english": "This sentence of yours sounds really authentic!",
+    "image_query": "taiwan night market street food"
+  },
+  {
+    "traditional": "初學者",
+    "simplified": "初学者",
+    "pinyin": "chūxuézhě",
+    "english": "beginner; novice",
+    "phrase": "中文初學者 (Zhōngwén chūxuézhě) — a beginner in Chinese",
+    "sentence": "我還是個初學者，請多多指教。",
+    "sentence_pinyin": "Wǒ hái shì ge chūxuézhě, qǐng duōduō zhǐjiào.",
+    "sentence_english": "I'm still a beginner, please give me guidance.",
+    "image_query": "student practicing writing notebook"
+  },
+  {
+    "traditional": "計畫",
+    "simplified": "计划",
+    "pinyin": "jìhuà",
+    "english": "plan; project; to plan (written 計畫 in Taiwan, 計劃/计划 on the mainland)",
+    "phrase": "學習計畫 (xuéxí jìhuà) — a study plan",
+    "sentence": "我今天的計畫是先復習單字。",
+    "sentence_pinyin": "Wǒ jīntiān de jìhuà shì xiān fùxí dānzì.",
+    "sentence_english": "My plan today is to review vocabulary first.",
+    "image_query": "planner notebook calendar desk"
+  },
+  {
+    "traditional": "打算",
+    "simplified": "打算",
+    "pinyin": "dǎsuàn",
+    "english": "to intend; to plan to",
+    "phrase": "打算出國 (dǎsuàn chūguó) — to plan to go abroad",
+    "sentence": "你週末打算做什麼？",
+    "sentence_pinyin": "Nǐ zhōumò dǎsuàn zuò shénme?",
+    "sentence_english": "What do you plan to do this weekend?",
+    "image_query": "person writing to-do list"
+  },
+  {
+    "traditional": "累積",
+    "simplified": "累积",
+    "pinyin": "lěijī",
+    "english": "to accumulate; to build up over time",
+    "phrase": "累積經驗 (lěijī jīngyàn) — to accumulate experience",
+    "sentence": "學語言需要每天累積，不能偷懶。",
+    "sentence_pinyin": "Xué yǔyán xūyào měitiān lěijī, bùnéng tōulǎn.",
+    "sentence_english": "Learning a language takes daily accumulation; you can't slack off.",
+    "image_query": "stack of coins growing savings"
+  },
+  {
+    "traditional": "字彙量",
+    "simplified": "字汇量",
+    "pinyin": "zìhuìliàng",
+    "english": "vocabulary size (Taiwan usage; the mainland usually says 詞彙量 cíhuìliàng)",
+    "phrase": "增加字彙量 (zēngjiā zìhuìliàng) — to grow one's vocabulary",
+    "sentence": "多閱讀可以增加你的字彙量。",
+    "sentence_pinyin": "Duō yuèdú kěyǐ zēngjiā nǐ de zìhuìliàng.",
+    "sentence_english": "Reading more can grow your vocabulary.",
+    "image_query": "open dictionary pages closeup"
+  },
+  {
+    "traditional": "夥伴",
+    "simplified": "伙伴",
+    "pinyin": "huǒbàn",
+    "english": "partner; companion",
+    "phrase": "練習夥伴 (liànxí huǒbàn) — a practice partner",
+    "sentence": "你是我最好的中文練習夥伴。",
+    "sentence_pinyin": "Nǐ shì wǒ zuì hǎo de Zhōngwén liànxí huǒbàn.",
+    "sentence_english": "You are my best Chinese practice partner.",
+    "image_query": "two friends high five teamwork"
+  },
+  {
+    "traditional": "修改",
+    "simplified": "修改",
+    "pinyin": "xiūgǎi",
+    "english": "to revise; to correct; to amend",
+    "phrase": "修改錯字 (xiūgǎi cuòzì) — to fix typos",
+    "sentence": "請幫我修改這個句子。",
+    "sentence_pinyin": "Qǐng bāng wǒ xiūgǎi zhège jùzi.",
+    "sentence_english": "Please help me correct this sentence.",
+    "image_query": "proofreading paper red pen corrections"
+  }
+]
